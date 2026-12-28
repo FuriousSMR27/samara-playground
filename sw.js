@@ -1,7 +1,7 @@
 // Cache only this game's shell and the model actually requested by this device.
 const root=self.registration.scope
 const prefix='samara-'+root
-const cacheName=prefix+'b58543f6aba775b5'
+const cacheName=prefix+'dcac824e201abb88'
 const index=new URL('index.html',root).href
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(['index.html','app.webmanifest','goat-180.png','goat-192.png','goat-512.png']))))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
