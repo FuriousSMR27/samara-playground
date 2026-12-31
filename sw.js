@@ -2,7 +2,7 @@
 // must not download another copy of a model or the physics engine from the network.
 const root=self.registration.scope
 const prefix='samara-'+root
-const cacheName=prefix+'9a0365208fa4b32a'
+const cacheName=prefix+'41f505b7920c025c'
 const index=new URL('index.html',root).href
 const shell=['index.html','app.webmanifest','goat-180.png','goat-192.png','goat-512.png','goat-maskable.png','goat-monochrome.png']
 const largeFiles=["mobile-b30dada8bc04.bin","full-03a7c56765b7.bin","suspension-41eb1da859dc.js","media-ac6d22eac86b.gz","ground-3d349204e5aa.gz"]
